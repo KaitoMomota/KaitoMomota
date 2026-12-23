@@ -1,6 +1,6 @@
 Hey there 👋
 
-The name's Kaito, I'm a computer science student from France 🇫🇷
+The name's Kaito, I'm a computer science student from France <img src="https://github.githubassets.com/images/icons/emoji/unicode/1f1eb-1f1f7.png" alt="French flag" height="16">
 
 It all started with Minecraft: as a kid I wanted my own server, so I learned to code. I haven't stopped since 😄
 
