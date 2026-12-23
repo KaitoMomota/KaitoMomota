@@ -1,11 +1,14 @@
-Hey there 👋
+# Hey there 👋
 
-The name's Kaito, I'm a computer science student from France <img src="https://github.githubassets.com/images/icons/emoji/unicode/1f1eb-1f1f7.png" alt="French flag" height="16">
+The name's Kaito, I'm a computer science student from France ✨
 
-It all started with Minecraft: as a kid I wanted my own server, so I learned to code. I haven't stopped since 😄
+It all started with Minecraft ⛏️
+<br>As a kid I wanted my own server, so I learned to code. I haven't stopped since 😄
 
-Now I touch a bit of everything: games, software, websites, servers, networking, pentest.
+Now I touch a bit of everything: games, software, websites, servers, networking, a bit of devops and even some pentest 😈
 
-The projects below are the ones I'm allowed to show, some are from school and some are just mine.
+The projects below are the ones I'm allowed to show 👀
+<br>Some are from school and some are just mine.
 
-Most of what I do on the side is private. I'm changing that little by little: I'd like my next projects to be in the open, for other people to use.
+Most of what I do on the side is private 🤫
+<br>I'm changing that little by little: I'd like my next projects to be in the open, for other people to use 💜
