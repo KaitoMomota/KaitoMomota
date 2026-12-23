@@ -11,6 +11,5 @@ The projects below are the ones I'm allowed to show 👀
 <h2></h2>
 
 Most of what I do on the side is private 🤫
-<br>I'm changing that little by little:
 
 ### I'd like my next projects to be in the open, for other people to use 💜
