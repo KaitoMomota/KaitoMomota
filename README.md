@@ -1,9 +1,8 @@
 # Hey there 👋
 
-The name's Kaito, I'm a computer science student from France ✨
+### The name's Kaito, I'm a computer science student from France ✨
 
-It all started with Minecraft ⛏️
-<br>As a kid I wanted my own server, so I learned to code. I haven't stopped since 😄
+It all started with Minecraft : as a kid I wanted my own server, so I learned to code. I haven't stopped since 😄
 
 Now I touch a bit of everything: games, software, websites, servers, networking, a bit of devops and even some pentest 😈
 
